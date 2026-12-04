@@ -13,5 +13,15 @@ public class Asset {
         isRegistered = false;
         isAssigned = false;
     }
+
+    public int getAssetId (){
+        return assetId;
+    }
+    public String getAssetname(){
+        return assetName;
+    }
+    public String getAssetType(){
+        return assetType;
+    }
 }
 
