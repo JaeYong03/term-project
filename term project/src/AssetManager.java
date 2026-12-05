@@ -11,4 +11,7 @@ public class AssetManager extends Person {
     public String getManagerName(){
         return name;
     }
+    public void setManagerName(String managerName){
+        this.name = managerName;
+    }
 }
