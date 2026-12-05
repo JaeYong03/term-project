@@ -10,7 +10,7 @@ public class User extends Person {
         assignedAssetId = 0;
         hasAsset = false;
     }
-
+    // 메서드 반환
     public int getUserId(){
         return userId;
     }
@@ -20,4 +20,12 @@ public class User extends Person {
     public boolean gethasAsset(){
         return hasAsset;
     }
+    // 사용자 정보 출력
+    public void print(){
+        System.out.println("사용자 번호 " + userId);
+        System.out.println("시용자 이름 " + name);
+        System.out.println("자산 보유 여부 " + hasAsset);
+        System.out.println("배정 받은 자산 번호 " + assignedAssetId);
+    }
+
 }
