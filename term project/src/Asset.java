@@ -23,5 +23,11 @@ public class Asset {
     public String getAssetType(){
         return assetType;
     }
+    public boolean getisAssigned() {
+        return isAssigned;
+    }
+    public boolean getisRegistered() {
+        return isRegistered;
+    }
 }
 
