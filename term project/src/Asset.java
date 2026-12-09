@@ -29,7 +29,7 @@ public class Asset {
     public boolean getIsRegistered() {
         return isRegistered;
     } // 등록 여부 반환
-    
+
     public void setAssetName(String assetName){
         this.assetName = assetName;
     } // 자산 이름 변경
@@ -41,5 +41,13 @@ public class Asset {
     } // 배정 여부 변경
     public void setIsRegistered(boolean isRegistered){
         this.isRegistered = isRegistered;
+    } // 자산 정보 출력
+
+    public void print(){
+        System.out.println("자산 번호: " + assetId);
+        System.out.println("자산 이름: " + assetName);
+        System.out.println("자산 종류: " + assetType);
+        System.out.println("배정 여부: " + isAssigned);
+        System.out.println("등록 여부: " + isRegistered);
     } // 자산 정보 출력
 }
