@@ -18,5 +18,15 @@ public class AssetManager extends Person {
     public int getAssetCount(){
         return assetCount;
     }
-    
+
+    // 자산 등록
+    public void registerAsset(Asset asset) {
+        if (asset.getIsRegistered() == true){
+            System.out.println("이미 등록된 자산입니다.");
+            return;
+        }
+        asset.setIsRegistered(true);
+        assetCount = assetCount + 1;
+        System.out.println("자산 등록 완료");
+    }
 }
