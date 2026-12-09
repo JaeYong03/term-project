@@ -29,4 +29,14 @@ public class User extends Person {
         System.out.println("배정 받은 자산 번호 " + assignedAssetId);
     }
 
+    public void takeAsset(int assetId){
+        assignedAssetId = assetId;
+        hasAsset = true;
+    } // 자산 받기
+
+    public void returnAsset(){
+        assignedAssetId = 0;
+        hasAsset =false;
+    } // 자산 반납
 }
+
