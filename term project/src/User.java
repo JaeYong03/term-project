@@ -13,13 +13,14 @@ public class User extends Person {
     // 메서드 반환
     public int getUserId(){
         return userId;
-    }
+    } // 사용자 아이디 반환
     public int getAssignedAssetId(){
         return assignedAssetId;
-    }
+    } // 배정받은 자산 번호 반환
     public boolean gethasAsset(){
         return hasAsset;
-    }
+    } // 자산 보유 여부 반환
+
     // 사용자 정보 출력
     public void print(){
         System.out.println("사용자 번호 " + userId);
