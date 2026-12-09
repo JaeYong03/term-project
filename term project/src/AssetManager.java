@@ -7,11 +7,16 @@ public class AssetManager extends Person {
         this.name = managerName;
         assetCount = 0;
     }
-
+    // 관리자 이름 반환 및 변경
     public String getManagerName(){
         return name;
     }
     public void setManagerName(String managerName){
         this.name = managerName;
     }
+    // 등록 자산 수 반환
+    public int getAssetCount(){
+        return assetCount;
+    }
+    
 }
