@@ -16,18 +16,18 @@ public class Asset {
 
     public int getAssetId (){
         return assetId;
-    }
+    } // 자산 번호 반환
     public String getAssetname(){
         return assetName;
-    }
+    } // 자산 이름 반환
     public String getAssetType(){
         return assetType;
-    }
+    } // 자산 종류 반환
     public boolean getisAssigned() {
         return isAssigned;
-    }
+    } // 배정 여부 반환
     public boolean getisRegistered() {
         return isRegistered;
-    }
+    } // 등록 여부 반환
 }
 
