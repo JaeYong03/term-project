@@ -17,17 +17,29 @@ public class Asset {
     public int getAssetId (){
         return assetId;
     } // 자산 번호 반환
-    public String getAssetname(){
+    public String getAssetName(){
         return assetName;
     } // 자산 이름 반환
     public String getAssetType(){
         return assetType;
     } // 자산 종류 반환
-    public boolean getisAssigned() {
+    public boolean getIsAssigned() {
         return isAssigned;
     } // 배정 여부 반환
-    public boolean getisRegistered() {
+    public boolean getIsRegistered() {
         return isRegistered;
     } // 등록 여부 반환
+    
+    public void setAssetName(String assetName){
+        this.assetName = assetName;
+    } // 자산 이름 변경
+    public void setAssetType(String assetType){
+        this.assetType = assetType;
+    } // 자산 종류 변경
+    public void setIsAssigned(boolean isAssigned){
+        this.isAssigned = isAssigned;
+    } // 배정 여부 변경
+    public void setIsRegistered(boolean isRegistered){
+        this.isRegistered = isRegistered;
+    } // 자산 정보 출력
 }
-
